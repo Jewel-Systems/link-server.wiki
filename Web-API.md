@@ -47,7 +47,7 @@ The payload follows this structure:
 So a consumer may simply check the success attribute to see whether their request was successful.
 ### Creating storage
 
-**`POST`** /storage/<id>
+**`POST`** `/storage/<id>`
 
 ```javascript
 
@@ -66,7 +66,7 @@ You will get back success.
 
 ### Getting storage
 
-**`GET`** /storage/<id>
+**`GET`** `/storage/<id>`
 
 You will get back success.
 
