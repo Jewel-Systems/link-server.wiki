@@ -85,7 +85,7 @@ You will get the type of machine that is being ran
 {
     "server": {
         "protocol": "http",
-        "location": "steve.zanity.net",
+        "host": "steve.zanity.net",
         "port": 53455
     },
     "errors": {
