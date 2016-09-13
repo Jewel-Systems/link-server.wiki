@@ -12,7 +12,7 @@ resource            | the RESTful resource referred to
 
 Example, if the server is hosted at `mac.tackout`, then to create a new user on the system, the full url to POST to may be:
 
-`mac.tackout/api/v1/user`
+`mac.tackout/link/storage`
 
 But in the documentation below, we will just say **`POST`** `/store`
 
@@ -73,5 +73,26 @@ You will get back success.
 ```javascript
 {
     /* any content that was stored */
+}
+```
+
+### Machine Type
+
+**`GET`** `/config`
+
+You will get the type of machine that is being ran
+```javascript
+{
+    "server": {
+        "protocol": "http",
+        "location": "steve.zanity.net",
+        "port": 53455
+    },
+    "errors": {
+        "404": "404.html"
+    },
+    "machine": {
+        "type": "late"
+    }
 }
 ```
